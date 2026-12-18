@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "TabNest · 后台打开链接",
+  "version": "1.0.0",
+  "description": "在当前网页点一次图标，逐个左键点击链接即可在后台新标签页打开，原页保留阅读位置。再次点图标关闭。",
+  "permissions": ["activeTab", "scripting"],
+  "action": {"default_title":"TabNest · 在此页开启后台打开"},
+  "icons": {"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+  "background": {"service_worker":"worker.js"}
+}
